@@ -1,366 +1,843 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="keywords" content="barber, haircut, hairstyle, beard grooming, shaving, hair salon, men care, hair styling, barber shop, hair booking">
-    <meta name="description" content="Book your next haircut easily! Professional barbers offering stylish haircuts, beard grooming, and a comfortable experience in a modern barber shop.">
-    <title>Haircut Booking</title>
-    <link rel="stylesheet" href="CSS/Style.css">
-    <link rel="stylesheet" href="CSS/all.css">
-    <link rel="icon" type="image/png" href="Images/logo5.png">
-    <link rel="apple-touch-icon" href="Images/logo5.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Clicker+Script&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-</head>
-    <body>
-        <header class="header-parent">
-            <div class="header-main">
-                <ul class="header-main-list">
-                    <li><a href="#">About Us</a></li>
-                    <li><a href="#">Privacy</a></li>
-                    <li><a href="#">FAQ</a></li>
-                    <li><a href="#">Careers</a></li>
-                </ul>
-                <ul class="header-main-icons">
-                    <li><a href="#">My Appointments</a></li>
-                    <li><a href="#">Track Your Booking</a></li>
-                    <li><a href="www.facebook.com" target="_self"><i class="fa-brands fa-facebook"></i></a></li>
-                    <li><a href="www.instagram.com" target="_self"><i class="fa-brands fa-instagram"></i></a></li>
-                    <li><a href="www.twitter.com" target="_self"><i class="fa-brands fa-twitter"></i></a></li>
-                    <li><a href="www.linkedin.com" target="_self"><i class="fa-brands fa-linkedin"></i></a></li>
-                    <li><a href="www.youtube.com" target="_self"><i class="fa-brands fa-youtube"></i></a></li>
-                </ul><!-- /header-main-icons -->
-            </div><!-- /header-main-->
-            <hr>
-            <div class="header-content">
-                <a class="header-content-image" href="#">
-                    <img src="Images/logo5.png" alt="brand">
-                    <p class="header-shope-title">Capital <span>Barber</span></p>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="keywords" content="real estate, apartments, houses, rent, buy, property, homes">
+        <meta name="description" content="Find your dream home with our real estate services. Browse apartments, houses, and commercial properties for sale or rent.">
+        <title>Real Estate Company</title>
+        <link rel="stylesheet" href="CSS/bootstrap.min.css">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="CSS/Style.css">
+        <link rel="stylesheet" href="CSS/all.css">
+        <link rel="icon" type="image/png" href="Images/logo5.png">
+        <link rel="apple-touch-icon" href="Images/logo5.png">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Clicker+Script&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    </head>
+    <body class="bg-light">
+        <!-- The Header -->
+        <nav class="navbar navbar-expand-sm navbar-dark  fixed-top" style="background-color:#1a1a1a;">
+            <header class="container-fluid w-100">
+                <!-- Logo + Brand -->
+                <img src="Images/Logo11.png" class="rounded-circle me-2" style="height: 50px; width:50px;" alt="Logo">
+                <a class="navbar-brand ps-1" href="javascript:void(0)">
+                    <span class="fw-bold text-success">Prime Estates</span>
                 </a>
-                <ul class="header-list">
-                    <li><a href="#"><span></span>Home</a></li>
-                    <li><a href="#"><span></span>Services</a></li>
-                    <li><a href="#"><span></span>Pricing</a></li>
-                    <li><a href="#"><span></span>Offers</a></li>
-                    <li class="header-list-main">
-                        <a href="#"><span></span>More
-                            <i class="fas fa-angle-down caret"></i>
-                        </a>
-                        <div class="header-list-dropdown">
-                            <div class="dropdown-col">
-                                <span class="dropdown-title">Our Services</span>
-                                <a href="#">Haircut</a>
-                                <a href="#">Beard Trim</a>
-                                <a href="#">Hair Coloring</a>
-                                <a href="#">Care Sessions</a>
-                            </div>
-                            <div class="dropdown-col">
-                                <p class="dropdown-title">Information</p>
-                                <a href="#">Book Appointment</a>
-                                <a href="#">Gallery</a>
-                                <a href="#">Customer Reviews</a>
-                            </div>
-                        </div>
+                <!-- Toggler for Mobile -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="vr bg-white me-1"></div>
+                <!-- Menu Links -->
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="javascript:void(0)">HOME</a>
                         </li>
-                    <li><a href="#"><span></span>Contact</a></li>
-                </ul>
-                <div class="header-content-icon">
-                    <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
-                    <a href="#"><i class="far fa-user"></i></a>
-                    <a href="#"><i class="fas fa-calendar-check"></i></a>
-                </div><!-- /header-content-icon-->
-            </div><!-- /header-content--> 
-            <div class="header-down">
-                <p>Up to 30% OFF on Full Grooming Packages, Book your appointment now! <a href="#">book now</a></p>
-            </div><!-- /header-down-->
-        </header><!-- /header-parent -->
-        <!--------------------------------------------------------------> 
-        <main class="home-parent">
-            <div class="home-content">
-                <span>Haircut Sale</span>
-                <h1 class="home-title">Hair Salon & Barbershop</h1>
-                <p class="home-paragh">Professional haircuts and grooming for men. Click below to book your luxury hair appointment at the saloneasily online.
-                </p>
-                <a href="#">book now</a>
-            </div><!--/home-content-->
-        </main><!--/home-parent-->
-        <!--------------------------------------------------------------> 
-        <section class="fashion-parent">
-            <div class="fashion-item item1">
-                <img class="fashion-image" src="Images/man2.png" alt="">
-                <div class="fashion-item-prudct">
-                    <h2>Men's Haircut</h2>
-                    <a href="#">book now</a> 
-                </div><!-- /fashion-item-prudct-->
-            </div><!-- /fashion-item item1-->
-            <div class="fashion-item item2">
-                <img class="fashion-image" src="Images/wonan.png" alt="">
-                <div class="fashion-item-prudct">
-                    <h2>women's Haircut</h2>
-                    <a href="#">book now</a>
-                </div><!-- /fashion-item-prudct-->
-            </div><!-- /fashion-item item2-->
-            <div class="fashion-item item3">
-                <img class="fashion-image" src="Images/kids.png" alt="">
-                <div class="fashion-item-prudct">
-                    <h2>kids's Haircut</h2>
-                    <a href="#">book now</a>
-                </div><!-- /fashion-item-prudct-->
-            </div><!-- /fashion-item item3-->   
-        </section><!-- /fashion-parent --> 
-        <!--------------------------------------------------------------> 
-        <section class="trend-container">
-            <div class="trend-title">
-                <h2>Featured Services This Week</h2>
-                <div class="trend-type">
-                    <a href="#">Haircut</a>
-                    <a  class="highlit" href="#">Beard Trim</a>
-                    <a href="#">Shaving</a>
-                    <a href="#">Packages</a>
-                </div><!-- /trend-type -->
-            </div><!-- /trend-title -->
-            <hr>
-            <div class="trend-parent">
-                <a href="#"><i class="fa-solid fa-angle-left"></i></a>
-                <div class="trend-item item1">
-                    <img class="trend-image" src="Images/Beard-Trim.png" alt="Beard Trim">
-                    <div class="trend-icon">
-                        <a href="#"><i class="fas fa-calendar-check"></i></a>
-                        <a href="#"><i class="far fa-heart"></i></a>
-                        <a href="#"><i class="fas fa-info-circle"></i></a>
-                    </div><!-- /trend-icon-->
-                    <a href="#">Beard Trim</a>
-                    <p>$10.00 <del>$15.00</del></p>
-                </div><!-- /trend-item item1-->
-                <div class="trend-item item2">
-                    <img class="trend-image" src="Images/Clean-Shave.png" alt="Shaving service">
-                    <div class="trend-icon">
-                        <a href="#"><i class="fas fa-calendar-check"></i></a>
-                        <a href="#"><i class="far fa-heart"></i></a>
-                        <a href="#"><i class="fas fa-info-circle"></i></a>
-                    </div><!-- /trend-icon-->
-                    <a href="#">Clean Shave</a>
-                    <p>$12.00 <del>$18.00</del></p>
-                </div><!-- /trend-item item2-->                 
-                <div class="trend-item item3">
-                    <img class="trend-image" src="Images/Haircut.png" alt="Haircut service">
-                    <div class="trend-icon">
-                        <a href="#"><i class="fas fa-calendar-check"></i></a>
-                        <a href="#"><i class="far fa-heart"></i></a>
-                        <a href="#"><i class="fas fa-info-circle"></i></a>
-                    </div><!-- /trend-icon-->
-                    <a href="#">Classic Haircut</a>
-                    <p>$15.00 <del>$20.00</del></p>
-                </div><!-- /trend-item item3-->
-                <div class="trend-item item4">
-                    <img class="trend-image" src="Images/Package.png" alt="Grooming Package">
-                    <div class="trend-icon">
-                        <a href="#"><i class="fas fa-calendar-check"></i></a>
-                        <a href="#"><i class="far fa-heart"></i></a>
-                        <a href="#"><i class="fas fa-info-circle"></i></a>
-                    </div><!-- /trend-icon-->
-                    <a href="#">Full Grooming Package</a>
-                    <p>$30.00 <del>$40.00</del></p>
-                </div><!-- /trend-item item4-->
-                <a href="#"><i class="fa-solid fa-angle-right"></i></a>
-            </div><!-- /trend-parent-->
-        </section><!--/trend-container-->
-        <!-------------------------------------------------------------->
-        <section class="customer-container">
-            <div class="customer-title">
-                <h2>Customer testimonial</h2>
-            </div><!-- /customer-title -->
-            <div class="customer-parent">
-                <div class="customer-content">
-                    <a href="#"><i class="fa-solid fa-angle-left"></i></a>
-                    <p class="customer-item">Excellent service! My haircut looks perfect,they are so awesome! They take their time to understand what you want, take their time to carefully cut your hair to perfection, and make sure you are happy before you leave. 
-                         The staff is very friendly.</p>
-                    </p>
-                    <a href="#"><i class="fa-solid fa-angle-right"></i></a>
-                </div><!--/customer-content -->
-                <div class="customer-tester">
-                    <div class="customer-tester-image">
-                        <img src="Images/men.png" alt=" ">
-                    </div><!--/customer-tester-image-->
-                    <span>petey cruiser</span>
-                    <p>Regular Customer</p>
-                </div><!--/customer-tester-->  
-            </div><!--/customer-parent -->
-        </section><!--/customer-container -->  
-        <!--------------------------------------------------------------> 
-        <section class="may-container">
-            <div class="may-title">
-                <h2>you may like</h2>
-            </div><!-- /may-title -->
-            <div class="may-parent">
-                <a href="#"><i class="fa-solid fa-angle-left"></i></a>
-                <div class="may-item item1">
-                    <img class="may-image" src="Images/gel.png" alt="">
-                    <div class="may-icon">
-                        <a href="#"><i class="fas fa-cart-plus"></i></a>
-                        <a href="#"><i class="far fa-heart"></i></a>
-                        <a href="#"><i class="fas fa-search-plus"></i></a>
-                    </div><!-- /may-icon-->
-                    <a href="#">Classic Hair Gel</a>
-                    <p>$15.00 <del>$20.00</del></p>
-                </div><!-- /may-item item1-->
-                <div class="may-item item2">
-                    <img class="may-image" src="Images/Shaving-kit.png" alt="">
-                    <div class="may-icon">
-                        <a href="#"><i class="fas fa-cart-plus"></i></a>
-                        <a href="#"><i class="far fa-heart"></i></a>
-                        <a href="#"><i class="fas fa-search-plus"></i></a>
-                    </div><!-- /may-icon-->
-                    <a href="#">Luxury Shaving Kit</a>
-                    <p>$45.00 <del>$60.00</del></p>
-                </div><!-- /may-item item2-->
-                <div class="may-item item3">
-                    <img class="may-image" src="Images/Beard-Care-Set.png" alt="">
-                    <div class="may-icon">
-                        <a href="#"><i class="fas fa-cart-plus"></i></a>
-                        <a href="#"><i class="far fa-heart"></i></a>
-                        <a href="#"><i class="fas fa-search-plus"></i></a>
-                    </div><!-- /may-icon-->
-                    <a href="#">Beard Care Set</a>
-                    <p>$65.00 <del>$80.00</del></p>
-                </div><!-- /may-item item3-->                
-                <div class="may-item item4">
-                    <img class="may-image" src="Images/Professional-Scissors.png" alt="">
-                    <div class="may-icon">
-                        <a href="#"><i class="fas fa-cart-plus"></i></a>
-                        <a href="#"><i class="far fa-heart"></i></a>
-                        <a href="#"><i class="fas fa-search-plus"></i></a>
-                    </div><!-- /may-icon-->
-                    <a href="#">Professional Scissors</a>
-                    <p>$25.00 <del>$45.00</del></p>
-                </div><!-- /may-item item4-->
-                <a href="#"><i class="fa-solid fa-angle-right"></i></a>
-            </div><!-- /may-parent-->
-        </section><!--/may-container-->
-        <!-------------------------------------------------------------->
-        <section class="news-container">
-            <div class="news-title">
-                <h2>latest news</h2>
-            </div><!-- /news-title -->
-            <div class="news-parent">
-                <div class="news-item item1">
-                    <img class="news-image" src="Images/beard_care_guide.png">
-                    <span>Care tips</span>
-                    <a class="a-title" href="#">What best ways to take care of the beard</a>
-                    <p>Tips from our experts for a stylish and healthy look..
-                    </p>
-                    <a href="#">Read more</a>
-                </div><!-- /news-item item1-->
-                <div class="news-item item2">
-                    <img class="news-image" src="Images/hair-style.png">
-                    <span>Latest trends</span>
-                    <a class="a-title" href="#">What curling irons are the best ones</a>
-                    <p>Learn about the latest fashion trends for 2025 in hair and beards...
-                    </p>
-                    <a href="#">Read more</a>
-                </div><!-- /news-item item2-->
-                <div class="news-item item3">
-                    <img class="news-image" src="Images/care-beard.png">
-                    <span>Care products</span>
-                    <a class="a-title" href="#">How to choose the right skincare products</a>
-                    <p>High quality products to maintain your hair, beard and skin...
-                    </p>
-                    <a href="#">Read more</a>
-                </div><!-- /news-item  item3-->
-            </div><!--/news-parent-->
-        </section><!-- news-container --> 
-        <!-------------------------------------------------------------->
-        <section class="icons-container">
-            <div class="icons-parent">
-                <div class="icons-item truck">
-                    <i class="fa-solid fa-scissors"></i>
-                    <h3 class="icons-item-title">Professional Barbers</h3>
-                    <p class="icons-item-paragh">Experienced stylists you can trust</p>
-                </div><!--/icons-item --> 
-                <div class="icons-item spa">
-                    <i class="fa-solid fa-spa"></i>
-                    <h3 class="icons-item-title">Relaxing Experience</h3>
-                    <p class="icons-item-paragh">Enjoy a soothing haircut in a calm environment</p>
-                </div><!--/icons-item --> 
-                <div class="icons-item wave">
-                    <i class="fa-solid fa-spray-can-sparkles"></i>
-                    <h3 class="icons-item-title">Premium Products</h3>
-                    <p class="icons-item-paragh">High-quality care for hair & beard</p>
-                </div><!--/icons-item --> 
-                <div class="icons-item user">
-                    <i class="fa-solid fa-user-clock"></i>
-                    <h3 class="icons-item-title">Flexible Appointments</h3>
-                    <p class="icons-item-paragh">Book anytime that suits you</p>
-                </div><!--/icons-item -->
-            </div><!--/icons-parent -->
-        </section><!--/icons-container -->                                               
-        <!-------------------------------------------------------------->
-        <footer>
-                <div class="footer-parent">
-                    <div class="footer-content">
-                        <div class="footer-content-healing">
-                            <h3 class="footer-healing-title">Subscribe Newsletter</h3>
-                            <p class="footer-healing-paragh">
-                                Get the grooming tips, and exclusive offers. 
-                            </p>
-                        </div><!-- /footer-content-healing -->
-                        <div class="footer-content-search">
-                            <input type="email" placeholder="Enter Your Email">
-                            <a href="#" class="footer-abtn">Subscribe</a>
-                        </div><!-- /footer-content-search -->
-                        <ul class="footer-content-icons">
-                            <li><a href="www.facebook.com" target="_self"><i class="fa-brands fa-facebook"></i></a></li>
-                            <li><a href="www.linkedin.com" target="_self"><i class="fa-brands fa-instagram"></i></a></li>
-                            <li><a href="www.twitter.com" target="_self"><i class="fa-brands fa-youtube"></i></a></li>
-                        </ul><!-- /footer-content-icons --> 
-                    </div><!-- /footer-content --> 
-                    <div class="footer-shope">
-                        <div class="footer-shope-logo">
-                            <img src="Images/logo5.png" alt="brand">
-                            <p class="footer-shope-title">Capital <span>Barber</span></p>
+                        <li class="nav-item">
+                            <a class="nav-link" href="javascript:void(0)">ABOUT US</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="javascript:void(0)" role="button" data-bs-toggle="dropdown"><span class="fw-bold text-success">M</span>ENU</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="javascript:void(0)">Apartments</a></li>
+                                <li><a class="dropdown-item" href="javascript:void(0)">Villas</a></li>
+                                <li><a class="dropdown-item" href="javascript:void(0)">Commercial Spaces</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="javascript:void(0)">CONTACT US</a>
+                        </li>
+                    </ul>
+                    <!-- Search & Login -->
+                    <form class="d-flex ms-4">
+                        <input class="form-control form-control-sm me-2  text-light border-secondary" type="search" placeholder="Search">
+                        <button class="btn btn-success btn-sm me-2" type="submit">Search</button>
+                        <button type="button" class="btn btn-sm btn-outline-success p-1" style="width:120px" data-bs-toggle="modal" data-bs-target="#Login">
+                            <i class="fa-solid fa-user fs-6"></i>Log in
+                        </button>                      
+                    </form>
+                </div>
+            </header>
+        </nav>
+        <!-- Login Modal -->
+        <div class="modal fade" id="Login" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog  modal-dialog-scrollable modal-login">
+                <div class="modal-content border-success">
+                    <div class="modal-header bg-dark text-light">
+                        <h4 class="modal-title">Log in</h4>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <form>
+                            <div class="mb-3 mt-3">
+                                <label for="email" class="form-label">Email address:</label>
+                                <input type="email" class="form-control border-success" id="email" placeholder="Enter your email">
+                            </div>
+                            <div class="mb-3">
+                                <label for="pwd">Password:</label>
+                                <input type="password" class="form-control border-success" id="pwd" placeholder="Enter password" name="pswd">
+                            </div>
+                            <div class="form-check mb-3">
+                                <input class="form-check-input" type="checkbox" id="remember">
+                                <label class="form-check-label" for="remember">Remember me</label>
+                            </div>
+                            <button type="submit" class="btn btn-success w-100">Submit</button>
+                       </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!----------------------------------------------------------------------------------------------------------------------->
+        <!-- Floating Social Icons -->
+        <main class="position-fixed top-50 end-0 translate-middle-y d-flex flex-column gap-2 pe-2 z-3">
+            <a href="https://facebook.com" target="_blank"
+                class="d-flex align-items-center justify-content-center rounded-circle bg-dark bg-opacity-75 text-white shadow p-2 text-decoration-none p-sm-2 p-md-2 p-lg-2 social-icon">
+                <i class="fab fa-facebook-f fs-6 fs-sm-6 fs-md-5"></i>
+            </a>
+            <a href="https://instagram.com" target="_blank"
+                class="d-flex align-items-center justify-content-center rounded-circle bg-dark bg-opacity-75 text-white shadow p-2 text-decoration-none social-icon">
+                <i class="fab fa-instagram fs-6 fs-sm-6 fs-md-5"></i>
+            </a>
+            <a href="https://wa.me/0000000000" target="_blank"
+                class="d-flex align-items-center justify-content-center rounded-circle bg-dark bg-opacity-75 text-white shadow p-2 text-decoration-none social-icon">
+                <i class="fab fa-whatsapp fs-6 fs-sm-6 fs-md-5 "></i>
+            </a>
+            <a href="https://twitter.com" target="_blank"
+                class="d-flex align-items-center justify-content-center rounded-circle bg-dark bg-opacity-75 text-white shadow p-2 text-decoration-none social-icon">
+                <i class="fab fa-twitter fs-6 fs-sm-6 fs-md-5"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank"
+                class="d-flex align-items-center justify-content-center rounded-circle bg-dark bg-opacity-75 text-white shadow p-2 text-decoration-none social-icon">
+                <i class="fab fa-linkedin-in fs-6 fs-sm-6 fs-md-5"></i>
+            </a>
+        </main>
+        <!----------------------------------------------------------------------------------------------------------------------->
+        <!-- Carousel -->
+        <section class="container-fluid p-0 w-100">
+            <div id="mainCarousel" class="carousel slide" data-bs-ride="carousel" style="max-height: 85vh; overflow: hidden;">
+                <!-- Indicators -->
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2"></button>
+                    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="3"></button>
+                </div>
+                <!-- The slideshow -->
+                <div class="carousel-inner ">
+                    <div class="carousel-item active w-100">
+                        <img src="Images/Modern_ Luxurious.png" class="d-block w-100" style="object-fit:cover; height: 85vh;" alt="Slide 1">
+                        <div class="carousel-caption bg-dark bg-opacity-50 p-3 rounded">
+                            <h3 class="text-success fw-bold">Luxury Apartments</h3>
+                            <p class="text-light">Find your dream home with Prime Estates</p>
+                            <a href="#" class="btn btn-outline-success">Call Us</a>
                         </div>
-                        <div class="footer-lists">
-                            <div class="footer-list">
-                                <h3>Men’s Services</h3>  
-                                <a href="#">Haircut</a>  
-                                <a href="#">Beard Trim</a>  
-                                <a href="#">Shaving</a>  
-                                <a href="#">Hair Styling</a>  
-                                <a href="#">Coloring</a>
-                            </div><!-- /footer-list -->
-                            <div class="footer-list">
-                                <h3>Women’s Services</h3>  
-                                <a href="#">Haircut</a>  
-                                <a href="#">Hair Styling</a>  
-                                <a href="#">Coloring</a>  
-                                <a href="#">Treatment</a>  
-                                <a href="#">Bridal Package</a> 
-                            </div><!-- /footer-list -->
-                            <div class="footer-list">
-                            <h3>Baby Services</h3> 
-                                <a href="#">Kids Haircut</a>  
-                                <a href="#">Styling</a>  
-                                <a href="#">Special Packages</a> 
-                            </div><!-- /footer-list-->
-                            <div class="footer-list last">
-                                <h3>Quick Links</h3>
-                                <a href="#">Track Your Order</a>
-                                <a href="#">Support</a>
-                                <a href="#">FAQ</a>
-                                <a href="#">Carrier</a>
-                                <a href="#">About</a>
-                                <a href="#">Contact Us</a>
-                            </div><!-- /footer-list-->                            
-                        </div><!-- /footer-lists--> 
-                    </div><!-- /footer-shope -->
-                    <div class="footer-title">
-                        Copyright &copy; 2025 . All rights reserved | This template is made with <i class="fa-solid fa-heart"></i> by <a href="#">CapBarber</a>
-                    </div> <!--/footer-title -->
-                </div><!-- /footer-parent -->
+                    </div>
+                    <div class="carousel-item ">
+                        <img src="Images/download (3).png" class="d-block w-100" style="object-fit:cover; height: 85vh;" alt="Slide 2">
+                        <div class="carousel-caption bg-dark bg-opacity-50 p-3 rounded">
+                            <h3 class="text-success fw-bold">Modern Villas</h3>
+                            <p class="text-light">Exclusive offers available now</p>
+                            <a href="#" class="btn btn-outline-success">Explore</a>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="Images/Modern Apartment.png" class="d-block w-100" style="object-fit:cover; height: 85vh;" alt="Slide 3">
+                        <div class="carousel-caption bg-dark bg-opacity-50 p-3 rounded">
+                            <h3 class="text-success fw-bold">Prime Locations</h3>
+                            <p class="text-light">Close to everything you need</p>
+                            <a href="#" class="btn btn-outline-success">Learn More</a>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="Images/Casa.png" class=" image-fluid d-block w-100" style="object-fit:cover; height: 85vh;" alt="Slide 4">
+                        <div class="carousel-caption bg-dark bg-opacity-50 p-3 rounded">
+                            <h3 class="text-success fw-bold">Affordable Prices</h3>
+                            <p class="text-light">Get the best deals today</p>
+                            <a href="#" class="btn btn-outline-success">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Left and right controls -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </section> 
+        <!---------------------------------------------------------------------------------------------------->
+        <!-- Welcome Section -->
+        <section class="container-fluid my-50 p-0">
+            <div class="card shadow w-100 border-0 rounded-0 bg-light">
+                <div class="card-body">
+                    <h5 class="card-title text-dark fs-2 fw-bold display-6">Welcom</h5>
+                    <p class="card-text text-muted "> 
+                        Discover exclusive properties, from luxury apartments to modern villas.  
+                        Our team is dedicated to helping you find the perfect home or investment opportunity.
+                    </p>
+                    <button type="button" class="btn btn-success px-4" data-bs-toggle="collapse" data-bs-target="#more">Learn More</button>
+                    <div id="more" class="collapse text-muted pt-2">
+                        At Prime Estates, we offer a wide range of real estate solutions tailored to your needs.  
+                        Whether you're buying, selling, or renting, we ensure a smooth and transparent process, 
+                        supported by expert guidance every step of the way.
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!---------------------------------------------------------------------------------------------------->  
+        <!-- Accordion Section -->
+        <section class="container-fluid my-5  bg-dark bg-opacity-25 p-0 shadow">
+            <br>
+            <!-- Section Title -->
+            <div class="row py-3 bg-dark">
+                <h2 class="text-white text-center display-7 fw-bolder"> The Most Famous Services In Our Real Estate</h2>
+            </div>
+            <br>
+            <!-- Accordion -->
+            <div class="accordion accordion-flush  rounded-1 m-0 " id="servicesAccordion">
+                <!-- Service 1 -->
+                <div class="accordion-item rounded-1 m-0">
+                    <h2 class="accordion-header" id="flush-headingOne">
+                    <button class="accordion-button collapsed fw-semibold bg-light shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+                        Apartments for Sale & Rent
+                    </button>
+                    </h2>
+                    <div id="flush-collapseOne" class="accordion-collapse collapse" aria-labelledby="flush-headingTwo" data-bs-parent="#servicesAccordion">
+                        <div class="accordion-body">Placeholder content for this accordion, which is intended to demonstrate the 
+                            Discover a variety of modern apartments in prime locations, available for both 
+                            sale and rent — with flexible payment plans to suit your needs
+                        </div>
+                    </div>
+                </div>
+                <!-- Service 2 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="flush-headingTwo">
+                    <button class="accordion-button collapsed  fw-semibold bg-light shadow-none" type="button" 
+                    data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+                        Luxury Villas
+                    </button>
+                    </h2>
+                    <div id="flush-collapseTwo" class="accordion-collapse collapse" aria-labelledby="flush-headingTwo" data-bs-parent="#servicesAccordion">
+                        <div class="accordion-body">Placeholder content for this accordion, which is intended to demonstrate the 
+                            Explore stunning villas with private gardens, pools, and breathtaking views — 
+                            perfect for families seeking comfort and privacy.
+                        </div>
+                    </div>
+                </div>
+                <!-- Service 3 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="flush-headingThree">
+                    <button class="accordion-button collapsed fw-semibold bg-light shadow-none" type="button" 
+                    data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+                        Commercial Spaces
+                    </button>
+                    </h2>
+                    <div id="flush-collapseThree" class="accordion-collapse collapse" aria-labelledby="flush-headingThree" data-bs-parent="#servicesAccordion">
+                        <div class="accordion-body">Placeholder content for this accordion, which is intended to demonstrate the 
+                        Find the ideal location for your business — from office spaces to retail shops — 
+                        with strategic locations that drive growth and success.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>           
+        <!---------------------------------------------------------------------------------------------------->
+        <!-- Translate Section -->
+        <section class="container-fluid bg-dark bg-opacity-25 p-0 my-5">
+            <div class="row py-3 bg-dark">
+                <h2 class="text-white text-center display-7 fw-bolder">Translate From Arabic To English</h2>
+            </div>
+            <div class="card shadow-sm rounded-1 mb-3 bg-light mx-2">
+                <div class="card-body">
+                    <h5 class="mb-3 fs-4 fw-bold text-dark">
+                        Write And Translate 
+                        <a href="#" class="text-success text-decoration-none">Press Here</a>
+                    </h5>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <button class="btn btn-success copy-btn" type="button" >Copy</button>
+                    </div>
+                    <br>
+                    <br>
+                    <textarea class="form-control border-success mb-3" rows="4">translate:
+                         </textarea>
+                </div>
+            </div>
+            <div class="row py-3 bg-dark">
+                <h2 class="text-white text-center display-7 fw-bolder">Translate From Arabic To French</h2>
+            </div>
+            <!-- Arabic -> French -->
+            <div class="card shadow-sm rounded-1 mb-3 bg-light mx-2">
+                <div class="card-body">
+                    <h5 class="mb-3 fs-4 fw-bold text-dark">Write And Translate 
+                        <a href="#" class="text-success text-decoration-none">Press Here</a>
+                    </h5>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <button class="btn btn-success copy-btn" type="button" >Copy</button>
+                    </div>
+                    <br>
+                    <br>
+                    <textarea class="form-control border-success mb-3" rows="4">translate:
+                         </textarea>
+                </div>
+            </div>
+            <!-- Arabic -> Turkish -->
+            <div class="row py-3 bg-dark" >
+                <h2 class="text-white text-center display-7 fw-bolder">Translate From Arabic To Turkish</h2>
+            </div>
+            <div class="card shadow-sm rounded-1 mb-3 bg-light mx-2">
+                <div class="card-body">
+                    <h5 class="mb-3 fs-4 fw-bold text-dark">Write And Translate 
+                        <a href="#" class="text-success text-decoration-none">Press Here</a>
+                    </h5>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <button class="btn btn-success copy-btn" type="button" >Copy</button>
+                    </div>
+                    <br>
+                    <br>
+                    <textarea class="form-control border-success mb-3" rows="4">translate:
+                         </textarea>
+                </div>
+            </div>
+        </section>
+
+        <!-- Copy Modal -->
+        <div class="modal fade" id="copyModal" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-top modal-dialog-scrollable">
+                <div class="modal-content border-success mx-auto" style="max-width: 400px; width: 90%;">
+                    <div class="modal-header" style="background-color:#14532d;">
+                        <h5 class="modal-title text-white">Message</h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body text-center">
+                        <p class="mb-0 fw-semibold">This message copied</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-success" data-bs-dismiss="modal">OK</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+      <!---------------------------------------------------------------------------------------------------->
+        <div class="container-fluid vh-50 my-4 shadow" style="background-image: url('Images/villa_in.png'); 
+                    background-size: cover; background-position: center; background-attachment: fixed; 
+                    min-height: 50vh;">
+        </div>
+        <!---------------------------------------------------------------------------------------------------->
+        <!-- Featured Properties Section -->
+        <div class="container-fluid py-5 bg-light">
+            <!-- Section Title -->
+            <div class="row bg-dark py-3 mb-5">
+                <h2 class="text-white text-center display-7 fw-bolder">.. Featured Properties ..</h2>
+            </div>
+            <!-- First Row -->
+            <div class="row w-75 mx-auto gy-5 mb-5">
+                <div class="col-md-4 col-sm-1 d-flex justify-content-center ">
+                    <div class="card text-bg-dark border-light shadow offer-item" style="height:450px ; width: 330px;">
+                        <img src="Images/villa_in.png" class="card-img-top m-auto" style="height:60% ; width: 90%;" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title  text-light fw-bold">Luxury Villa</h5>
+                            <div class="d-grid gap-1 d-md-flex justify-content-md-end pt-2">
+                                <a href="#" class="btn btn-success me-md-2 up">Show</a>
+                            </div>
+                            <p class="card-text text-light pt-2">Private Pool | Garden | Gated Community</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-1 d-flex justify-content-center">
+                    <div class="card text-bg-dark border-light shadow offer-item" style="height:450px ; width: 330px;">
+                        <img src="Images/Modern-Apartment.png" class="card-img-top m-auto" style="height:60% ; width: 90%;" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title text-light fw-bold">Modern Apartment</h5>
+                            <div class="d-grid gap-1 d-md-flex justify-content-md-end pt-2">
+                                <a href="#" class="btn btn-success me-md-2 up">Show</a>
+                            </div>
+                            <p class="card-text text-light pt-2">2 Bedrooms | City View | Close to Metro</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-1 d-flex justify-content-center">
+                    <div class="card text-bg-dark border-light shadow offer-item" style="height:450px ; width: 330px;">
+                        <img src="Images/Office-Space.png" class="card-img-top m-auto" style="height:60% ; width: 90%;" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title text-light fw-bold">Office Space</h5>
+                            <div class="d-grid gap-1 d-md-flex justify-content-md-end pt-2">
+                                <a href="#" class="btn btn-success me-md-2 up">Show</a>
+                            </div>
+                            <p class="card-text text-light pt-2">Downtown | Fully Furnished | High-Speed Internet</p>
+                        </div>
+                    </div>
+                </div>                                                    
+            </div>
+            <!-- Second Row -->
+            <div class="row w-75 mx-auto gy-4 mb-5">
+                <div class="col-md-4 col-sm-1 d-flex justify-content-center">
+                    <div class="card text-bg-dark border-light shadow offer-item" style="height:450px ; width: 330px;">
+                        <img src="Images/Warehouse.png" class="card-img-top m-auto" style="height:60% ; width: 90%;" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title  text-light fw-bold">Ware House</h5>
+                            <div class="d-grid gap-1 d-md-flex justify-content-md-end pt-2">
+                                <a href="#" class="btn btn-success me-md-2 up">Show</a>
+                            </div>
+                            <p class="card-text text-light pt-2">Spacious | Easy Access | Perfect for Storage</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-1 d-flex justify-content-center">
+                    <div class="card text-bg-dark border-light shadow offer-item" style="height:450px ; width: 330px;">
+                        <img src="Images/Penthouse.png" class="card-img-top m-auto" style="height:60% ; width: 90%;" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title text-light fw-bold">Pent House</h5>
+                            <div class="d-grid gap-1 d-md-flex justify-content-md-end pt-2">
+                                <a href="#" class="btn btn-success me-md-2 up">Show</a>
+                            </div>
+                            <p class="card-text text-light pt-2">Panoramic View | Large Balcony | Premium Finishes</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-1 d-flex justify-content-center">
+                    <div class="card text-bg-dark border-light shadow offer-item" style="height:450px ; width: 330px;">
+                        <img src="Images/coworking-space-main.png" class="card-img-top m-auto" style="height:60% ; width: 90%;" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title text-light fw-bold">Co-Working Space</h5>
+                            <div class="d-grid gap-1 d-md-flex justify-content-md-end pt-2">
+                                <a href="#" class="btn btn-success me-md-2 up">Show</a>
+                            </div>
+                            <p class="card-text text-light pt-2">Flexible Desks | Modern Amenities | Networking Opportunities</p>
+                        </div>
+                    </div>
+                </div>                                                    
+            </div>
+            <!-- Third Row -->
+            <div class="row w-75 mx-auto gy-4 mb-5 justify-content-center">
+                <!-- Warehouse Card -->
+                <div class="col-md-4 col-sm-1 d-flex justify-content-center">
+                    <div class="card text-bg-dark border-light shadow offer-item" style="height: 450px; width: 330px;">
+                        <img src="Images/Spacious Warehouse.png" class="card-img-top m-auto" style="height: 60%; width: 90%; object-fit: cover;" alt="Warehouse">
+                        <div class="card-body">
+                            <h5 class="card-title text-light fw-bold">Spacious Warehouse</h5>
+                            <div class="d-grid gap-1 d-md-flex justify-content-md-end pt-2">
+                                <a href="#" class="btn btn-success me-md-2 up">Show</a>
+                            </div>
+                            <p class="card-text text-light pt-2">
+                                Large storage area | Easy truck access | Secure location
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Penthouse Card -->
+                <div class="col-md-4 col-sm-1 d-flex justify-content-center">
+                    <div class="card text-bg-dark border-light shadow offer-item" style="height: 450px; width: 330px;">
+                        <img src="Images/Visualization of Apartment Complex.jfif" class="card-img-top m-auto" style="height: 60%; width: 90%; object-fit: cover;" alt="Penthouse">
+                        <div class="card-body">
+                            <h5 class="card-title text-light fw-bold">Apartment Complex</h5>
+                            <div class="d-grid gap-1 d-md-flex justify-content-md-end pt-2">
+                                <a href="#" class="btn btn-success me-md-2 up">Show</a>
+                            </div>
+                            <p class="card-text text-light pt-2">
+                                Panoramic city views | Large balcony | Premium finishes
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>        
+        </div>
+        <!---------------------------------------------------------------------------------------------------->
+        <div class="container-fluid vh-50 my-4" style="background-image: url('Images/villa_in.png'); 
+                    background-size: cover; background-position: center; background-attachment: fixed; 
+                    min-height: 50vh;">
+        </div>       
+        <!---------------------------------------------------------------------------------------------------->        
+        <!--Thanks section-->
+        <section class="container-fluid  bg-light  py-5">
+            <h2 class="text-white bg-dark text-center display-7 fw-bolder mw-100 py-4">.. Thanks For ..</h2>
+            <div class="parent container py-5 ">
+                <div class="row justify-content-center g-4">
+                    <div class="col-lg-4 col-md-6 col-sm-12  px-3  text-white  thanks ">
+                        <div class="card text-bg-dark border-light shadow mx-auto" style="height:370px ; width: 300px;">
+                            <img src="Images/Alexis_Petit.png" class="card-img" style="height:368px ; width: 298px;" alt="...">
+                            <div class="card-img-overlay bg-dark bg-opacity-75 d-flex flex-column justify-content-between" >
+                                <h5 class="card-title">All Thanks And Appreciation </h5>
+                                <span class="card-text d-block pb-3">
+                                    <small><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clock text-success" viewBox="0 0 16 16">
+                                    <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"/>
+                                    <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0"/>
+                                    </svg> Jun 22,2025</small>
+                                </span>
+                                <img src="Images/Alexis_Petit.png" class="card-img-bottom rounded-pill w-50 h-50 d-block mt-5" alt="Alexis">
+                                <span class="card-text pt-2 d-block">Eng.Alexis Petit</span>
+                                <Span class="card-text">Director Of UI/UX</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-12  px-3  text-white  thanks ">
+                        <div class="card text-bg-dark border-light shadow mx-auto" style="height:370px ; width: 300px;">
+                            <img src="Images/Fashion_men.png" class="card-img" style="height:368px ; width: 298px;" alt="...">
+                            <div class="card-img-overlay bg-dark bg-opacity-75" >
+                                <h5 class="card-title">All Thanks And Appreciation </h5>
+                                <span class="card-text d-block pb-3">
+                                    <small><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clock text-success" viewBox="0 0 16 16">
+                                    <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"/>
+                                    <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0"/>
+                                    </svg> Jun 22,2025</small>
+                                </span>
+                                <img src="Images/Fashion_men.png" class="card-img-bottom rounded-pill w-50 h-50 d-block mt-5" alt="...">
+                                <span class="card-text pt-2 d-block">Eng.Mohamed Hady</span>
+                                <span class="card-text">Content Creator</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-12  px-3  text-white  thanks ">
+                        <div class="card text-bg-dark border-light shadow mx-auto" style="height:370px ; width: 300px;">
+                            <img src="Images/download (2).png" class="card-img" style="height:368px ; width: 298px;" alt="...">
+                            <div class="card-img-overlay bg-dark bg-opacity-75" >
+                                <h5 class="card-title">All Thanks And Appreciation </h5>
+                                <span class="card-text d-block pb-3">
+                                    <small><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clock text-success" viewBox="0 0 16 16">
+                                    <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"/>
+                                    <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0"/>
+                                    </svg> Jun 22,2025</small>
+                                </span>
+                                <img src="Images/download (2).png" class="card-img-bottom rounded-pill w-50 h-50 d-block mt-5" alt="...">
+                                <span class="card-text pt-2 d-block">Eng.Sami Fathe</span>
+                                <span class="card-text">Web Developer</span>
+                            </div>
+                        </div>
+                    </div>                                            
+                </div>
+            </div>
+        </section>
+        <!---------------------------------------------------------------------------------------------------->
+        <!-- Real Estate News Section -->
+        <section class="container-fluid bg-light  py-5">
+            <div class="parent w-75 m-auto ">
+                <h2 class="text-muted text-center display-5 fw-bold mb-5">Latest Real Estate News</h2>
+                <!-- Item 1 -->
+                <div class="row flex-md-row-reverse mb-5 Item">
+                    <div class="col-md-4  p-0 bg-dark text-white hover-scale">
+                        <img src="Images/Commercial-Spaces-for-Sale.png" class="w-100 h-100 custom-clip-right  shadow"
+                         style=" object-fit: cover;" alt="Real Estate News">
+                    </div>
+                    <div class="col-md-8 p-4  bg-dark text-white ">
+                        <h3 fw-bold text-success>Commercial Spaces for Sale</h3>
+                        <span class="text-secondary d-block mb-2">Tue, Jun 10, 2025</span>
+                        
+                        <div class="progress mb-3" style="height:10px ; width: 120px;">
+                            <div class="progress-bar bg-success progress-bar-animated" style="width:70%;"></div>
+                        </div>
+                        <p>
+                            A new commercial complex is now available for investors, offering prime city locations 
+                            and exceptional opportunities for growth. With flexible unit sizes, modern facilities, 
+                            and a design focused on maximizing customer footfall, this project is ideal for retail 
+                            stores, offices, and restaurants. Take advantage of competitive pricing and high ROI 
+                            potential in one of the most rapidly developing business hubs.
+                        </p>
+                        <div class="d-flex flex-row gap-2 flex-nowrap mt-3" style="width: 75%; overflow-x:auto;">
+                             <button class="btn btn-secondary btn-sm flex-fill d-flex align-items-center justify-content-center text-truncate text-muted">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-mic-fill text-muted" viewBox="0 0 16 16">
+                                    <path d="M5 3a3 3 0 0 1 6 0v5a3 3 0 0 1-6 0z"/>
+                                    <path d="M3.5 6.5A.5.5 0 0 1 4 7v1a4 4 0 0 0 8 0V7a.5.5 0 0 1 1 0v1a5 5 0 0 1-4.5 4.975V15h3a.5.5 0 0 1 0 1h-7a.5.5 0 0 1 0-1h3v-2.025A5 5 0 0 1 3 8V7a.5.5 0 0 1 .5-.5"/>
+                                </svg>Podcast
+                            </button>
+                            <button class="btn btn-secondary btn-sm flex-fill d-flex align-items-center justify-content-center text-truncate text-muted">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clock text-muted" viewBox="0 0 16 16">
+                                    <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"/>
+                                    <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0"/>
+                                </svg>13 Mins
+                            </button>
+                            <button class="btn btn-secondary btn-sm flex-fill d-flex align-items-center justify-content-center text-truncate text-muted">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-play-fill text-muted" viewBox="0 0 16 16">
+                                    <path d="m11.596 8.697-6.363 3.692c-.54.313-1.233-.066-1.233-.697V4.308c0-.63.692-1.01 1.233-.696l6.363 3.692a.802.802 0 0 1 0 1.393"/>  
+                                </svg>Play Episode
+                            </button>
+                        </div>
+                    </div>
+                </div> 
+                <!-- Item 2 -->
+                <div class="row flex-md-row mb-5 Item">
+                    <div class="col-md-4  p-0 bg-dark text-white hover-scale">
+                        <img src="Images/new-launch-residential.png" class=" w-100 h-100 custom-clip-left shadow"
+                         style=" object-fit: cover;" alt="Real Estate News">
+                    </div>
+                    <div class="col-md-8 p-4  bg-dark text-white ">
+                        <h3 fw-bold text-success>New Apartment Project Launch</h3>
+                        <span class="text-secondary d-block mb-2">Mon , May ,21 ,2025</span>
+                        
+                        <div class="progress mb-3" style="height:10px ; width: 120px;">
+                            <div class="progress-bar bg-success progress-bar-animated" style="width:70%;"></div>
+                        </div>
+                        <p>
+                            A new luxury apartment project is now open for booking with flexible payment plans and 
+                            smart home features. The project offers a variety of apartment sizes designed for 
+                            modern lifestyles, featuring open living spaces, energy-efficient systems, and 
+                            premium finishes. Residents will enjoy exclusive access to community facilities such 
+                            as a gym, swimming pool, and green areas, making it the perfect place to live and invest.
+                        </p>
+                        <div class="d-flex flex-row gap-2 flex-nowrap mt-3" style="width: 75%; overflow-x:auto;">
+                             <button class="btn btn-secondary btn-sm flex-fill d-flex align-items-center justify-content-center text-truncate text-muted">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-mic-fill text-muted" viewBox="0 0 16 16">
+                                    <path d="M5 3a3 3 0 0 1 6 0v5a3 3 0 0 1-6 0z"/>
+                                    <path d="M3.5 6.5A.5.5 0 0 1 4 7v1a4 4 0 0 0 8 0V7a.5.5 0 0 1 1 0v1a5 5 0 0 1-4.5 4.975V15h3a.5.5 0 0 1 0 1h-7a.5.5 0 0 1 0-1h3v-2.025A5 5 0 0 1 3 8V7a.5.5 0 0 1 .5-.5"/>
+                                </svg>Podcast
+                            </button>
+                            <button class="btn btn-secondary btn-sm flex-fill d-flex align-items-center justify-content-center text-truncate text-muted">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clock text-muted" viewBox="0 0 16 16">
+                                    <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"/>
+                                    <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0"/>
+                                </svg>13 Mins
+                            </button>
+                            <button class="btn btn-secondary btn-sm flex-fill d-flex align-items-center justify-content-center text-truncate text-muted">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-play-fill text-muted" viewBox="0 0 16 16">
+                                    <path d="m11.596 8.697-6.363 3.692c-.54.313-1.233-.066-1.233-.697V4.308c0-.63.692-1.01 1.233-.696l6.363 3.692a.802.802 0 0 1 0 1.393"/>  
+                                </svg>Play Episode
+                            </button>
+                        </div>
+                    </div>
+                </div> 
+                <!-- Item 3-->
+                <div class="row flex-md-row-reverse mb-5 Item">
+                    <div class="col-md-4  p-0 bg-dark text-white hover-scale">
+                        <img src="Images/Exclusive-Luxury-Villas.png" class=" w-100 h-100 custom-clip-right shadow"
+                         style=" object-fit: cover;" alt="Real Estate News">
+                    </div>
+                    <div class="col-md-8 p-4  bg-dark text-white ">
+                        <h3 fw-bold text-success>Exclusive Luxury Villas</h3>
+                        <span class="text-secondary d-block mb-2">Sat, Jul 5, 2025</span>
+                        
+                        <div class="progress mb-3" style="height:10px ; width: 120px;">
+                            <div class="progress-bar bg-success progress-bar-animated" style="width:70%;"></div>
+                        </div>
+                        <p>
+                            Discover our exclusive collection of high-end villas featuring private swimming pools, 
+                            beautifully landscaped gardens, and elegant modern interiors designed for ultimate comfort. 
+                            Each villa offers spacious living areas, premium finishes, and panoramic views that blend 
+                            luxury with privacy. Perfect for families seeking a serene lifestyle in a prestigious 
+                            neighborhood with top-tier amenities and security.
+                        </p>
+                        <div class="d-flex flex-row gap-2 flex-nowrap mt-3" style="width: 75%; overflow-x:auto;">
+                             <button class="btn btn-secondary btn-sm flex-fill d-flex align-items-center justify-content-center text-truncate text-muted">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-mic-fill text-muted" viewBox="0 0 16 16">
+                                    <path d="M5 3a3 3 0 0 1 6 0v5a3 3 0 0 1-6 0z"/>
+                                    <path d="M3.5 6.5A.5.5 0 0 1 4 7v1a4 4 0 0 0 8 0V7a.5.5 0 0 1 1 0v1a5 5 0 0 1-4.5 4.975V15h3a.5.5 0 0 1 0 1h-7a.5.5 0 0 1 0-1h3v-2.025A5 5 0 0 1 3 8V7a.5.5 0 0 1 .5-.5"/>
+                                </svg>Podcast
+                            </button>
+                            <button class="btn btn-secondary btn-sm flex-fill d-flex align-items-center justify-content-center text-truncate text-muted">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clock text-muted" viewBox="0 0 16 16">
+                                    <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"/>
+                                    <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0"/>
+                                </svg>13 Mins
+                            </button>
+                            <button class="btn btn-secondary btn-sm flex-fill d-flex align-items-center justify-content-center text-truncate text-muted">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-play-fill text-muted" viewBox="0 0 16 16">
+                                    <path d="m11.596 8.697-6.363 3.692c-.54.313-1.233-.066-1.233-.697V4.308c0-.63.692-1.01 1.233-.696l6.363 3.692a.802.802 0 0 1 0 1.393"/>  
+                                </svg>Play Episode
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 4 -->
+                <div class="row flex-md-row mb-5 Item">
+                    <div class="col-md-4  p-0 bg-dark text-white hover-scale">
+                        <img src="Images/Top-Tips-for-First-Time-Buyers.png" class=" w-100 h-100 custom-clip-left shadow"
+                         style=" object-fit: cover;" alt="Real Estate News">
+                    </div>
+                    <div class="col-md-8 p-4  bg-dark text-white ">
+                        <h3 fw-bold text-success>Top Tips for First-Time Buyers</h3>
+                        <span class="text-secondary d-block mb-2">Fri, Jun 21, 2025</span>
+                        
+                        <div class="progress mb-3" style="height:10px ; width: 120px;">
+                            <div class="progress-bar bg-success progress-bar-animated" style="width:70%;"></div>
+                        </div>
+                        <p>
+                            Learn how to choose the right property, negotiate prices, and avoid common pitfalls 
+                            when purchasing your first home. This guide covers everything from evaluating 
+                            neighborhoods and checking property documents to understanding mortgage options 
+                            and planning your budget. With practical tips and expert advice, you’ll gain 
+                            confidence to make informed decisions and secure a home that truly matches your 
+                            lifestyle and financial goals.
+                        </p>
+                        <div class="d-flex flex-row gap-2 flex-nowrap mt-3" style="width: 75%; overflow-x:auto;">
+                             <button class="btn btn-secondary btn-sm flex-fill d-flex align-items-center justify-content-center text-truncate text-muted">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-mic-fill text-muted" viewBox="0 0 16 16">
+                                    <path d="M5 3a3 3 0 0 1 6 0v5a3 3 0 0 1-6 0z"/>
+                                    <path d="M3.5 6.5A.5.5 0 0 1 4 7v1a4 4 0 0 0 8 0V7a.5.5 0 0 1 1 0v1a5 5 0 0 1-4.5 4.975V15h3a.5.5 0 0 1 0 1h-7a.5.5 0 0 1 0-1h3v-2.025A5 5 0 0 1 3 8V7a.5.5 0 0 1 .5-.5"/>
+                                </svg>Podcast
+                            </button>
+                            <button class="btn btn-secondary btn-sm flex-fill d-flex align-items-center justify-content-center text-truncate text-muted">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clock text-muted" viewBox="0 0 16 16">
+                                    <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"/>
+                                    <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0"/>
+                                </svg>13 Mins
+                            </button>
+                            <button class="btn btn-secondary btn-sm flex-fill d-flex align-items-center justify-content-center text-truncate text-muted">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-play-fill text-muted" viewBox="0 0 16 16">
+                                    <path d="m11.596 8.697-6.363 3.692c-.54.313-1.233-.066-1.233-.697V4.308c0-.63.692-1.01 1.233-.696l6.363 3.692a.802.802 0 0 1 0 1.393"/>  
+                                </svg>Play Episode
+                            </button>
+                        </div>
+                    </div>
+                </div>              
+            </div>               
+        </section>
+        <!------------------------------------------------------------------------------------------------------------------>
+        <!-- Media Section -->
+        <section class="container-fluid py-5 bg-light">
+            <div class="container text-center">
+                <div class="row g-4">
+                    <!-- WhatsApp -->
+                    <div class="col-sm-3 media">
+                        <div class="card shadow border-0 mx-auto" style="width:200px;">
+                            <h5 class="card-title text-dark text-center py-2">Subscribe Now</h5>
+                            <img src="Images/Whatsapp_logo.png" class="card-img-top mx-auto w-25 h-25" alt="WhatsApp">
+                            <div class="card-body">
+                                <a href="#" class="btn btn-success btn-sm w-100" target="_blank">Go To Link</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- YouTube -->
+                    <div class="col-sm-3 media">
+                        <div class="card shadow border-0 mx-auto" style="width:200px;">
+                            <h5 class="card-title text-dark text-center py-2">Subscribe Now</h5>
+                            <img src="Images/youtube.png" class="card-img-top mx-auto w-25 h-25 rounded-3" alt="YouTube">
+                            <div class="card-body">
+                                <a href="#" class="btn btn-danger btn-sm w-100" target="_blank">Go To Link</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Facebook -->
+                    <div class="col-sm-3 media">
+                        <div class="card shadow border-0 mx-auto" style="width:200px;">
+                            <h5 class="card-title text-dark text-center py-2">Subscribe Now</h5>
+                            <img src="Images/Faceboo_icon1.png" class="card-img-top mx-auto w-25 h-25 rounded-3" alt="Facebook">
+                            <div class="card-body">
+                                <a href="#" class="btn btn-primary btn-sm w-100" target="_blank">Go To Link</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Instagram -->
+                    <div class="col-sm-3 media">
+                        <div class="card shadow border-0 mx-auto" style="width:200px;">
+                            <h5 class="card-title text-dark text-center py-2">Subscribe Now</h5>
+                            <img src="Images/Instagramicon.png" class="card-img-top mx-auto w-25 h-25 rounded-3" alt="Instagram">
+                            <div class="card-body">
+                                <a href="#" class="btn btn-warning btn-sm w-100" target="_blank">Go To Link</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>   
+        <!---------------------------------------------------------------------------------------------->
+        <footer class="container-fluid bg-dark text-light mt-5">
+            <!-- ====== Desktop Layout ====== -->
+            <div class="  d-none d-lg-block">
+                <!-- row  -->
+                <div class="row text-center border-top py-3">
+                    <div class="col-md-4 p-3">  
+                        <img src="Images/Logo2.png" class="rounded-circle mb-2" style="height: 50px; width:50px;" alt="Logo">
+                        <a class="navbar-brand text-white" href="javascript:void(0)">Good Company</a>
+                    </div>
+                    <div class="col-md-4 p-3">
+                        <img src="Images/Logo2.png" class="rounded-circle mb-2" style="height: 50px; width:50px;" alt="Logo">
+                        <a class="navbar-brand text-white" href="javascript:void(0)">Important Links</a>
+                    </div>                    
+                    <div class="col-md-4 p-3">
+                        <img src="Images/Logo2.png" class="rounded-circle mb-2" style="height: 50px; width:50px;" alt="Logo">
+                        <a class="navbar-brand text-white" href="javascript:void(0)">Vision</a>
+                    </div>                    
+                </div>
+
+                <!-- row 2 -->
+                <div class="row text-center border-top py-3">
+                    <div class="col-sm text-white mb-3 d-flex flex-column justify-content-center align-items-center">
+                        <div>Tel:000-000-000</div>
+                        <div>Address: SYRIA</div>
+                        <div>Fax:000-000-000</div> 
+                    </div>
+                    <div class="col-sm text-success mb-3 d-flex flex-column justify-content-center align-items-center">
+                        <div>Visit Us</div>
+                        <div>Take A Look</div>
+                        <div>Your Health is More Important</div>
+                    </div>
+                    <div class="col-sm text-white mb-3 d-flex flex-column justify-content-center align-items-center">
+                        <div>Services For All</div>
+                        <div>Provide Best Services</div>
+                        <div>You Will Be Better Than Before</div>
+                    </div>
+                </div>
+            </div>
+            <!-- ====== Mobile Layout ====== -->
+            <div class=" d-block d-lg-none">
+                <div class="text-center py-3">
+                    <img src="Images/Logo2.png" class="rounded-circle mb-2" style="height: 50px; width:50px;" alt="Logo">
+                    <p class="mb-1 fw-bold">Good Company</p>
+                    <div class="text-white-50 small">
+                        <div>Tel: 000-000-000</div>
+                        <div>Address: SYRIA</div>
+                        <div>Fax: 000-000-000</div>
+                    </div>
+                </div>
+                <hr class="border-secondary m-0">
+                <div class="text-center py-3">
+                    <img src="Images/Logo2.png" class="rounded-circle mb-2" style="height: 50px; width:50px;" alt="Logo">
+                    <p class="mb-1 fw-bold">Important Links</p>
+                    <div class="text-success small">
+                        <div>Visit Us</div>
+                        <div>Take A Look</div>
+                        <div>Your Health is More Important</div>
+                    </div>
+                </div>
+                <hr class="border-secondary m-0">
+                <div class="text-center py-3">
+                    <img src="Images/Logo2.png" class="rounded-circle mb-2" style="height: 50px; width:50px;" alt="Logo">
+                    <p class="mb-1 fw-bold">Vision</p>
+                    <div class="text-white-50 small">
+                        <div>Services For All</div>
+                        <div>Provide Best Services</div>
+                        <div>You Will Be Better Than Before</div>
+                    </div>
+                </div>
+                <hr class="border-secondary m-0">
+            </div> 
+            <!---->
+            <div class="row border-top py-3">
+                <p class="text-center text-success fs-6 mb-0">
+                    &copy; 2025 Prime Estates. All Rights Reserved. Designed by <span class="fw-bold">BAYAN AHMED ZARNAHJI</span>
+                </p>
+            </div>             
         </footer>
-        <!-------------------------------------------------------------->
+        
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+        <script>
+            document.querySelectorAll('.copy-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // اختر الـ textarea ضمن نفس card
+                    const textArea = btn.closest('.card-body').querySelector('textarea');
+                    textArea.select();
+                    textArea.setSelectionRange(0, 99999);
+                    navigator.clipboard.writeText(textArea.value);
+
+                    // إنشاء Tooltip مؤقت
+                    const tooltip = new bootstrap.Tooltip(btn, {
+                        title: "Copied!",
+                        placement: "bottom",
+                        trigger: "manual",
+                        customClass: 'no-arrow-tooltip'
+                    });
+                    tooltip.show();
+                    setTimeout(() => tooltip.dispose(), 2000);
+
+                    // عرض Modal
+                    const copyModal = new bootstrap.Modal(document.getElementById('copyModal'));
+                    copyModal.show();
+                });
+            });
+
+            </script>
     </body>
 </html>
